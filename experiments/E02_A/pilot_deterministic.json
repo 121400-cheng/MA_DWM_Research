@@ -1,0 +1,38 @@
+{
+  "domain": "deterministic",
+  "pilot": {
+    "state": 2.489962577819824,
+    "warmstart": 408.2441711425781,
+    "reward": 0.00433763861656189,
+    "discrete_mismatches": 10,
+    "initial_max": 0.0
+  },
+  "thresholds": {
+    "state": 9.959850311279297,
+    "reward": 0.01735055446624756,
+    "warmstart": 1632.9766845703125
+  },
+  "warp_determinism": 7,
+  "fields": [
+    "action",
+    "actor",
+    "contact_signature",
+    "ctrl",
+    "episode_length",
+    "full",
+    "goal",
+    "nefc",
+    "phase",
+    "prev_action",
+    "prev_prev_action",
+    "qacc_warmstart",
+    "qfrc_applied",
+    "qpos",
+    "qvel",
+    "sim_context",
+    "solver_niter",
+    "time",
+    "xfrc_applied"
+  ],
+  "protocol_sha256": "fd5a100f44235f2ee756c7e605793fd000226fbe565945aadc20e6f43780f945"
+}

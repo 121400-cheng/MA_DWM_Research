@@ -1,0 +1,28 @@
+{
+  "baseline": {
+    "total_return": -1773.70556640625,
+    "mean_step_reward": -17.7370548248291,
+    "mean_formation_rmse_m": 2.5509133338928223,
+    "final_formation_rmse_m": 2.5835561752319336,
+    "mean_vel_sync_rmse_ms": 0.9264042377471924,
+    "mean_speed_rmse_ms": 0.9676133394241333,
+    "mean_stability_cost": 0.005299201235175133,
+    "fall_rate": 0.0,
+    "mean_residual_rms": 0.0
+  },
+  "e03_trained": {
+    "total_return": -1673.8663330078125,
+    "mean_step_reward": -16.738662719726562,
+    "mean_formation_rmse_m": 2.4929325580596924,
+    "final_formation_rmse_m": 2.4194998741149902,
+    "mean_vel_sync_rmse_ms": 0.8046277165412903,
+    "mean_speed_rmse_ms": 0.8866077661514282,
+    "mean_stability_cost": 0.006129005923867226,
+    "fall_rate": 0.0,
+    "mean_residual_rms": 0.12293043591082096
+  },
+  "return_improvement": 99.8392333984375,
+  "formation_rmse_reduction_pct": 2.272941815104643,
+  "vel_sync_rmse_reduction_pct": 13.14507385048619,
+  "elapsed_seconds": 389.9408309400005
+}

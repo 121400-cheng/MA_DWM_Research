@@ -1,0 +1,17 @@
+{
+  "domain": "snapshot_deterministic",
+  "pilot": {
+    "state": 0.01970328390598297,
+    "warmstart": 8.668647766113281,
+    "reward": 7.301568984985352e-07,
+    "discrete_mismatches": 4,
+    "initial_max": 0.0
+  },
+  "thresholds": {
+    "state": 0.07881313562393188,
+    "reward": 2.9206275939941406e-06,
+    "warmstart": 34.674591064453125
+  },
+  "warp_determinism": 7,
+  "protocol_sha256": "fd5a100f44235f2ee756c7e605793fd000226fbe565945aadc20e6f43780f945"
+}

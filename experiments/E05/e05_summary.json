@@ -1,0 +1,75 @@
+{
+  "final_table": [
+    {
+      "method": "Baseline_Cruise",
+      "clean_return": -846.7310180664062,
+      "clean_final_form_m": 0.9622629284858704,
+      "clean_final_sync_ms": 0.12443298101425171,
+      "clean_final_min_dist_m": 0.7695159316062927,
+      "clean_fall_rate": 0.0,
+      "po_return": -853.1087036132812,
+      "po_final_form_m": 0.9699234962463379,
+      "po_final_sync_ms": 0.13013586401939392,
+      "po_final_min_dist_m": 0.7676478624343872,
+      "po_fall_rate": 0.0,
+      "train_seconds": 0.0
+    },
+    {
+      "method": "M1_REINFORCE_DreamerV3",
+      "clean_return": -1236.4842529296875,
+      "clean_final_form_m": 0.4957443177700043,
+      "clean_final_sync_ms": 0.19384117424488068,
+      "clean_final_min_dist_m": 0.9226557612419128,
+      "clean_fall_rate": 0.0,
+      "po_return": -1238.677978515625,
+      "po_final_form_m": 0.5110872983932495,
+      "po_final_sync_ms": 0.17963936924934387,
+      "po_final_min_dist_m": 0.944426417350769,
+      "po_fall_rate": 0.0,
+      "train_seconds": 579.7437329370005
+    },
+    {
+      "method": "M2_Pure_BPTT_NoCritic",
+      "clean_return": -187.91050720214844,
+      "clean_final_form_m": 0.1277402937412262,
+      "clean_final_sync_ms": 0.07495719194412231,
+      "clean_final_min_dist_m": 1.0278563499450684,
+      "clean_fall_rate": 0.0,
+      "po_return": -237.99285888671875,
+      "po_final_form_m": 0.20739634335041046,
+      "po_final_sync_ms": 0.09598497301340103,
+      "po_final_min_dist_m": 1.01082444190979,
+      "po_fall_rate": 0.0,
+      "train_seconds": 607.6512506220024
+    },
+    {
+      "method": "M3_Hybrid_BPTT_DreamerV3",
+      "clean_return": -188.29644775390625,
+      "clean_final_form_m": 0.12851423025131226,
+      "clean_final_sync_ms": 0.07615901529788971,
+      "clean_final_min_dist_m": 1.0270057916641235,
+      "clean_fall_rate": 0.0,
+      "po_return": -239.96694946289062,
+      "po_final_form_m": 0.21205177903175354,
+      "po_final_sync_ms": 0.09841033816337585,
+      "po_final_min_dist_m": 1.0052014589309692,
+      "po_fall_rate": 0.0,
+      "train_seconds": 582.6303337579993
+    },
+    {
+      "method": "M4_Full_SuperMimic_DreamerV3_RSSM",
+      "clean_return": -154.5855255126953,
+      "clean_final_form_m": 0.0659029483795166,
+      "clean_final_sync_ms": 0.07005360722541809,
+      "clean_final_min_dist_m": 1.0207123756408691,
+      "clean_fall_rate": 0.0,
+      "po_return": -186.84109497070312,
+      "po_final_form_m": 0.09803058952093124,
+      "po_final_sync_ms": 0.09050963819026947,
+      "po_final_min_dist_m": 1.0022718906402588,
+      "po_fall_rate": 0.0,
+      "train_seconds": 582.3656189470021
+    }
+  ],
+  "elapsed_seconds": 2482.3252949900016
+}

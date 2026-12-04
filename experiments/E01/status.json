@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "stage": "all E01 checks and render complete",
+  "utc_start": "2026-11-30T08:04:50.687981+00:00",
+  "protocol_sha256": "978d1372cf9c30dd1e9a446e3d827cf107624e37d823357cf6c9a5b48b43faa0",
+  "n1_checks": 25,
+  "consistency_checks": 40,
+  "permutation_checks": 42,
+  "jacobian_blocks": 103,
+  "jacobian_offdiag_max": 0.0,
+  "gradient_formal_checks": 9,
+  "gradient_exploratory_checks": 6,
+  "gradient_exploratory_passes": 6,
+  "gradient_formal_min_cosine": 0.9999955042829705,
+  "gradient_formal_max_relative_error": 0.003885444774876557,
+  "n8_serial_median_ms": 25.621324499994103,
+  "n8_batch_median_ms": 2.949456499990788,
+  "utc_end": "2026-11-30T08:05:23.242120+00:00"
+}

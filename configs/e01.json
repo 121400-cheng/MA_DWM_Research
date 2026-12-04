@@ -1,0 +1,58 @@
+{
+  "counts": [
+    1,
+    2,
+    3,
+    5,
+    8
+  ],
+  "horizons": [
+    1,
+    2,
+    5,
+    10,
+    20
+  ],
+  "epsilons": [
+    0.0001,
+    3E-05,
+    1E-05
+  ],
+  "cpu_threads": 4,
+  "precision": {
+    "n1": {
+      "atol": 1E-06,
+      "rtol": 1E-06
+    },
+    "native_reference_replay": {
+      "atol": 0.002,
+      "rtol": 0.002
+    },
+    "vectorized_fp64": {
+      "atol": 1E-08,
+      "rtol": 1E-08
+    },
+    "jacobian_offdiag_max": 0,
+    "gradient": {
+      "min_cosine": 0.9999,
+      "max_rel_error": 0.005,
+      "min_sign_agreement": 0.99,
+      "min_norm_ratio": 0.995,
+      "max_norm_ratio": 1.005,
+      "near_zero": 1E-09
+    }
+  },
+  "profile": {
+    "warmup": 20,
+    "samples": 100
+  },
+  "task": {
+    "sigma_m": 2,
+    "target_speed_m_s": 0.7,
+    "tracking_weight": 1,
+    "formation_weight": 2,
+    "consensus_weight": 0.5,
+    "smoothness_weight": 0.01,
+    "discount": 0.99
+  }
+}

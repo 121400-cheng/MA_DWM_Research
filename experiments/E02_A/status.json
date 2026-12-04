@@ -1,0 +1,14 @@
+{
+  "stage": "E02-A",
+  "status": "failed_prerequisite_pilot",
+  "formal_started": false,
+  "pilot_modes": 5,
+  "best_mode": "fresh_deterministic",
+  "protocol_sha256": "fd5a100f44235f2ee756c7e605793fd000226fbe565945aadc20e6f43780f945",
+  "best_state_max_abs": 0.00007534027099609375,
+  "best_warmstart_max_abs": 0.022064208984375,
+  "original_state_cap": 0.00001,
+  "original_warmstart_cap": 0.001,
+  "reference_backend_one_step_matches": 2,
+  "reference_backend_one_step_cases": 4
+}

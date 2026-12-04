@@ -1,0 +1,55 @@
+{
+  "model_seed": 53021,
+  "pilot_seed": 63021,
+  "formal_seed": 73021,
+  "lanes": 16,
+  "prefix": 6,
+  "horizons": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    32
+  ],
+  "repeats": 3,
+  "files": [
+    "../motions/walk1_subject1.npz",
+    "../motions/multi/jumps1_subject1.npz"
+  ],
+  "pilot_frames": [
+    400,
+    4200,
+    13052,
+    15000
+  ],
+  "formal_frames": [
+    24,
+    850,
+    1530,
+    2780,
+    5150,
+    6800,
+    9100,
+    11250,
+    13046,
+    13310,
+    16600,
+    22450,
+    2700,
+    7380,
+    10310,
+    19850
+  ],
+  "floor": {
+    "state": 1e-7,
+    "reward": 1e-7,
+    "warmstart": 0.00001
+  },
+  "cap": {
+    "state": 0.00001,
+    "reward": 0.00001,
+    "warmstart": 0.001
+  },
+  "noise_multiplier": 4
+}

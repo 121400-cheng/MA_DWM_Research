@@ -1,0 +1,6 @@
+{
+  "stage": "E02-C",
+  "status": "not_run",
+  "blocked_by": "E02-A did not pass and E02-B did not run",
+  "optimization_rows": 0
+}

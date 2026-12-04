@@ -1,0 +1,1 @@
+sample_id,seed,agents,horizon,objective,epsilon,gradient_cosine_similarity,relative_gradient_error,gradient_sign_agreement,gradient_norm_ratio,finite_difference_noise,near_zero_gradient_rate,contact_class

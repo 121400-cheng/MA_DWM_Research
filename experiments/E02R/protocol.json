@@ -1,0 +1,40 @@
+{
+  "version": "E02R-v1",
+  "model_seed": 53021,
+  "pilot_seed": 63021,
+  "formal_seed": 73021,
+  "lanes": 16,
+  "prefix": 6,
+  "horizons": [1, 2, 5, 10, 20, 32],
+  "r4_horizons": [1, 2, 5, 10, 20],
+  "r1_solver_grid": [
+    {"iterations": 10, "ls_iterations": 20, "label": "train_10_20"},
+    {"iterations": 50, "ls_iterations": 50, "label": "mid_50_50"},
+    {"iterations": 100, "ls_iterations": 50, "label": "default_100_50"}
+  ],
+  "r2_stability_lambdas": [0.0, 0.5, 2.0],
+  "r2_epsilons": [0.0001, 3e-05, 1e-05],
+  "snr_min": 10.0,
+  "residual_max_inf": 0.15,
+  "files": [
+    "../motions/walk1_subject1.npz",
+    "../motions/multi/jumps1_subject1.npz"
+  ],
+  "pilot_frames": [400, 4200, 13052, 15000],
+  "formal_frames": [
+    24, 850, 1530, 2780, 5150, 6800, 9100, 11250,
+    13046, 13310, 16600, 22450, 2700, 7380, 10310, 19850
+  ],
+  "task": {
+    "sigma_m": 2.0,
+    "target_speed_m_s": 0.7,
+    "tracking_weight": 1.0,
+    "formation_weight": 2.0,
+    "consensus_weight": 0.5,
+    "smoothness_weight": 0.01,
+    "discount": 0.99,
+    "anchor_pos_threshold": 0.25,
+    "anchor_ori_threshold": 0.8,
+    "termination_softness": 0.1
+  }
+}

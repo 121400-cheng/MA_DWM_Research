@@ -1,0 +1,16 @@
+{
+  "task": "SuperMimic-MaxCoord-G1",
+  "source": "/home/zhu/supermimic_ws/supermimic",
+  "sim_source": "/home/zhu/supermimic_ws/mjlab_research",
+  "windows_source": "/mnt/d/supermimic",
+  "checkpoint": "logs/SuperMimic-MaxCoord-G1/2026-11-24_21-31-13",
+  "motion": "../motions/walk1_subject1.npz",
+  "wandb_run": "wandb/offline-run-20261124_213113-lphhjuyz",
+  "seed": 43,
+  "actor_seed": 401,
+  "device": "cuda:0",
+  "samples": 8,
+  "representation": "maxcoord",
+  "actor_obs": "proprio",
+  "history_length": 10
+}

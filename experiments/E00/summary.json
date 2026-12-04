@@ -1,0 +1,220 @@
+{
+  "status": "passed",
+  "dimensions": {
+    "state_dim": 182,
+    "rep_dim": 214,
+    "aux_dim": 7,
+    "prediction_dim": 84,
+    "context_dim": 33,
+    "observation_dim": 93,
+    "actor_goal_dim": 640,
+    "wm_goal_dim": 670,
+    "critic_input_dim": 917,
+    "action_dim": 29,
+    "control_dt": 0.02,
+    "simulation_dt": 0.005,
+    "imagination_horizon": 32,
+    "wm_window": 8,
+    "wm_scored_successors": 7,
+    "history_length": 10,
+    "num_bodies": 14
+  },
+  "model_parameter_count": {
+    "dynamics": 9144404,
+    "actor": 11603037,
+    "critic": 268801
+  },
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "dtype": "torch.float32",
+  "dynamics_cuda_mlp_dtype": "torch.bfloat16 under source autocast",
+  "versions": {
+    "torch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "mujoco": "4.0.1",
+    "warp": "1.19.0"
+  },
+  "normalization_statistics": {
+    "state_normalization": {
+      "_mean": {
+        "shape": [
+          1,
+          214
+        ],
+        "min": -0.9884545207023621,
+        "max": 1.0
+      },
+      "_var": {
+        "shape": [
+          1,
+          214
+        ],
+        "min": 0.0,
+        "max": 8.96333122253418
+      },
+      "_std": {
+        "shape": [
+          1,
+          214
+        ],
+        "min": 0.0,
+        "max": 2.993882417678833
+      },
+      "count": {
+        "shape": [],
+        "min": 3072512,
+        "max": 3072512
+      }
+    },
+    "action_normalization": {
+      "_mean": {
+        "shape": [
+          1,
+          29
+        ],
+        "min": -0.6237519979476929,
+        "max": 0.7804809212684631
+      },
+      "_var": {
+        "shape": [
+          1,
+          29
+        ],
+        "min": 0.0031380830332636833,
+        "max": 0.2732999324798584
+      },
+      "_std": {
+        "shape": [
+          1,
+          29
+        ],
+        "min": 0.05601859465241432,
+        "max": 0.5227809548377991
+      },
+      "count": {
+        "shape": [],
+        "min": 3072512,
+        "max": 3072512
+      }
+    }
+  },
+  "original_fixture_loss": 0.07138416171073914,
+  "native_repeat_rep_max": 1.1920928955078125e-07,
+  "native_repeat_aux_max": 5.960464477539063e-08,
+  "action_gradient_norm": 0.3673939108848572,
+  "actor_gradient_norm": 4.196009159088135,
+  "body_position_error_cm": {
+    "1": 0.17509054159745574,
+    "8": 0.513394083827734,
+    "32": 4.320216551423073
+  },
+  "reference_frames": [
+    0,
+    1861,
+    3723,
+    5585,
+    7446,
+    9308,
+    11170,
+    13032
+  ],
+  "checkpoint_hashes": {
+    "world_model.pt": "800bd12954d394d9c647583e4d39c108134e047b1d02e74af90c9d36e14123bb",
+    "actor.pt": "a814a1a3ae9792eee36eec1bd599330d5e1e90668ded96b1821aa0006adc22e4",
+    "critic.pt": "2718304510a30cdab625a52bcdc4d39d61e7a75cd4e14bb5fdd815c2b889b5cc",
+    "policy_motion.onnx": "d7937cbd399746861ed561b5c65be183d68082bd36017aaa10339bc79c9b9a7c"
+  },
+  "fixture_sha256": "48758a6d7fa5708bb9150e1fa6c402e794b548830066a8a8c2f69cede18a345b",
+  "runner": {
+    "wandb_project": "supermimic",
+    "run_name": null,
+    "wandb_run_path": null,
+    "headless": true,
+    "buffer_size": 1000,
+    "representation": "maxcoord",
+    "actor_obs": "proprio",
+    "log_interval": 10,
+    "save_interval": 1000,
+    "history_length": 10,
+    "termination_softness": 0.05,
+    "dynamics_hidden_dims": [
+      2048,
+      2048,
+      2048
+    ],
+    "wm": {
+      "lr": 0.0002,
+      "num_batches": 10,
+      "batch_size": 2048,
+      "horizon": 8,
+      "nominal_error_root_pose_pos": 0.01,
+      "nominal_error_root_pose_ori": 0.02,
+      "nominal_error_joint_pos": 0.1,
+      "nominal_error_joint_vel": 3.14,
+      "nominal_error_body_pos": 0.05,
+      "nominal_error_body_rot": 0.1,
+      "nominal_error_body_vel": 1.0,
+      "nominal_error_body_avel": 3.14
+    },
+    "max_iterations": 1000000,
+    "replay_ratio": 16,
+    "latent_dim": 32,
+    "actor_hidden_dims": [
+      2048,
+      1024,
+      512,
+      256
+    ],
+    "critic_hidden_dims": [
+      256,
+      128
+    ],
+    "latent_bc_weight": 0.1,
+    "tasks": {
+      "velocity": {
+        "lin_vel_x_range": [
+          -1.5,
+          1.5
+        ],
+        "lin_vel_y_range": [
+          -0.5,
+          0.5
+        ],
+        "ang_vel_z_range": [
+          -3.14,
+          3.14
+        ],
+        "window_frames": 25,
+        "command_noise": [
+          0.5,
+          0.5,
+          0.785
+        ]
+      }
+    },
+    "slot_mix": {
+      "motion": 1.0,
+      "velocity": 0.0
+    },
+    "policy": {
+      "lr": 0.0002,
+      "num_batches": 1,
+      "batch_size": 4096,
+      "horizon": 32,
+      "gamma": 0.99,
+      "survival_masking": true,
+      "beta2": 0.95,
+      "grad_clip_value": 0.1,
+      "lam": 0.95
+    },
+    "sampling_mode": "return",
+    "return_sampler": {
+      "gamma": 0.99,
+      "horizon": 20,
+      "memory": 256,
+      "steepness": 25.0,
+      "explore": 0.5,
+      "keep": 0.1
+    }
+  }
+}

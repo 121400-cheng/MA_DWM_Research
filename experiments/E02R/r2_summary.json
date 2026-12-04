@@ -1,0 +1,11 @@
+{
+  "weight_detach_check": {
+    "detach_False_agent2_dy_grad": 2.2556819272540727,
+    "detach_True_agent2_dy_grad": 2.3300906256797482
+  },
+  "total_checks": 45,
+  "passed_checks": 45,
+  "min_cosine": 0.9999954751380936,
+  "max_relative_error": 0.003883550830712836,
+  "elapsed_seconds": 17.721398083000167
+}

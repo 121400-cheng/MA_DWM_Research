@@ -1,0 +1,7 @@
+{
+  "stage": "E02-B",
+  "status": "not_run",
+  "blocked_by": "E02-A did not pass",
+  "formal_samples": 0,
+  "gradient_rows": 0
+}

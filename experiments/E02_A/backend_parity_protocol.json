@@ -1,0 +1,21 @@
+{
+  "initial_frames": [
+    400,
+    4200,
+    15000,
+    6000
+  ],
+  "limits_absolute": {
+    "qpos": 1e-05,
+    "qvel": 1e-05
+  },
+  "horizons": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    32
+  ],
+  "settings": "single native C MuJoCo; same XML and mapped physical DR; direct actuator ctrl tape"
+}

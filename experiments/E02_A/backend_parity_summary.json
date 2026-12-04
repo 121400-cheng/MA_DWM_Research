@@ -1,0 +1,7 @@
+{
+  "one_step_qpos_worst": 5.440569639247883e-07,
+  "one_step_qvel_worst": 1.7093579102400724e-05,
+  "cpu_exact_repeat": true,
+  "one_step_valid": 2,
+  "one_step_cases": 4
+}

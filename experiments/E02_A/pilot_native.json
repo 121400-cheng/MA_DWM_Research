@@ -1,0 +1,38 @@
+{
+  "domain": "native",
+  "pilot": {
+    "state": 7.291808128356934,
+    "warmstart": 1350.155029296875,
+    "reward": 0.01046917587518692,
+    "discrete_mismatches": 24,
+    "initial_max": 0.0
+  },
+  "thresholds": {
+    "state": 29.167232513427734,
+    "reward": 0.04187670350074768,
+    "warmstart": 5400.6201171875
+  },
+  "warp_determinism": 0,
+  "fields": [
+    "action",
+    "actor",
+    "contact_signature",
+    "ctrl",
+    "episode_length",
+    "full",
+    "goal",
+    "nefc",
+    "phase",
+    "prev_action",
+    "prev_prev_action",
+    "qacc_warmstart",
+    "qfrc_applied",
+    "qpos",
+    "qvel",
+    "sim_context",
+    "solver_niter",
+    "time",
+    "xfrc_applied"
+  ],
+  "protocol_sha256": "fd5a100f44235f2ee756c7e605793fd000226fbe565945aadc20e6f43780f945"
+}

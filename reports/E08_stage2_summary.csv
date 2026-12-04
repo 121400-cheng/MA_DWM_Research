@@ -1,0 +1,3 @@
+method,box_dx_m,mean_abs_yaw_deg,final_abs_yaw_deg,final_abs_y_drift_m,max_box_contacts,fell
+baseline_equal_push,0.281393182988255,3.942485120777696,4.375572239890482,0.037493458188262906,10.2,0.0
+stage2_interaction_wm_dreamerv3,0.785200996301997,9.875259191395358,18.5471515549917,0.09344321424987254,12.6,0.0

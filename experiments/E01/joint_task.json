@@ -1,0 +1,52 @@
+[
+  {
+    "horizon": 1,
+    "team_minus_individual_gradient_norm": 0.054203791481460935,
+    "full_agent_gradient_norms": [
+      0.08668644908943736,
+      0.0864460426770108,
+      0.28269208526149536
+    ],
+    "b2_b3_prediction_max_abs": 0.0
+  },
+  {
+    "horizon": 2,
+    "team_minus_individual_gradient_norm": 0.12974748502663908,
+    "full_agent_gradient_norms": [
+      0.24937978364409302,
+      0.20954632759015931,
+      0.4109603574104436
+    ],
+    "b2_b3_prediction_max_abs": 0.0
+  },
+  {
+    "horizon": 5,
+    "team_minus_individual_gradient_norm": 0.3687711331227526,
+    "full_agent_gradient_norms": [
+      0.3814253930616752,
+      0.33602535014922885,
+      0.8245112699533793
+    ],
+    "b2_b3_prediction_max_abs": 0.0
+  },
+  {
+    "horizon": 10,
+    "team_minus_individual_gradient_norm": 0.7783383223642624,
+    "full_agent_gradient_norms": [
+      0.6271028164853095,
+      0.6581865219985096,
+      1.4907041850051368
+    ],
+    "b2_b3_prediction_max_abs": 0.0
+  },
+  {
+    "horizon": 20,
+    "team_minus_individual_gradient_norm": 3.4649891951833243,
+    "full_agent_gradient_norms": [
+      0.6601769062508528,
+      1.8046985045677577,
+      3.2883871973966783
+    ],
+    "b2_b3_prediction_max_abs": 0.0
+  }
+]

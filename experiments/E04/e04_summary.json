@@ -1,0 +1,29 @@
+{
+  "best_update": 100,
+  "baseline": {
+    "total_return": -848.725830078125,
+    "init_formation_rmse_m": 0.728100597858429,
+    "mean_formation_rmse_m": 0.8288244605064392,
+    "final_formation_rmse_m": 0.9653975367546082,
+    "mean_vel_sync_rmse_ms": 0.13306908309459686,
+    "final_vel_sync_rmse_ms": 0.13209591805934906,
+    "init_min_dist_m": 0.9046435952186584,
+    "final_min_dist_m": 0.772574782371521,
+    "fall_rate": 0.0
+  },
+  "e04_trained": {
+    "total_return": -192.78651428222656,
+    "init_formation_rmse_m": 0.7268161773681641,
+    "mean_formation_rmse_m": 0.3462373614311218,
+    "final_formation_rmse_m": 0.13778014481067657,
+    "mean_vel_sync_rmse_ms": 0.16190069913864136,
+    "final_vel_sync_rmse_ms": 0.0763777419924736,
+    "init_min_dist_m": 0.9044656753540039,
+    "final_min_dist_m": 1.0324093103408813,
+    "fall_rate": 0.0
+  },
+  "return_improvement": 655.9393157958984,
+  "final_formation_rmse_reduction_pct": 85.72814415149077,
+  "final_vel_sync_reduction_pct": 42.180089199911514,
+  "elapsed_seconds": 542.5161915799981
+}
