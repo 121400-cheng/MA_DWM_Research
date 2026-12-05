@@ -1,0 +1,49 @@
+{
+  "variants": [
+    {
+      "variant": "A1_NoComm_PureBPTT",
+      "use_comm": false,
+      "use_critic": false,
+      "mean_return": -893.0924796313047,
+      "mean_final_goal_err_m": 0.4610065460205077,
+      "mean_in_goal_steps": 14.5,
+      "mean_form_rmse_m": 0.5683228713312347,
+      "leader_msg_norm": 0.0,
+      "fall_rate": 0.0
+    },
+    {
+      "variant": "A2_LearnedComm_PureBPTT",
+      "use_comm": true,
+      "use_critic": false,
+      "mean_return": -608.3621735349298,
+      "mean_final_goal_err_m": 0.7570195883512496,
+      "mean_in_goal_steps": 19.0,
+      "mean_form_rmse_m": 0.49356523492132565,
+      "leader_msg_norm": 1.1739041839133608,
+      "fall_rate": 0.0
+    },
+    {
+      "variant": "A3_NoComm_DreamerV3Critic",
+      "use_comm": false,
+      "use_critic": true,
+      "mean_return": -805.0458678528666,
+      "mean_final_goal_err_m": 3.4501779079437256,
+      "mean_in_goal_steps": 19.0,
+      "mean_form_rmse_m": 0.5214566358555861,
+      "leader_msg_norm": 0.0,
+      "fall_rate": 0.0
+    },
+    {
+      "variant": "A4_Full_RSSM_LearnedComm_DreamerV3",
+      "use_comm": true,
+      "use_critic": true,
+      "mean_return": 145.52326709777117,
+      "mean_final_goal_err_m": 2.0885783433914185,
+      "mean_in_goal_steps": 28.0,
+      "mean_form_rmse_m": 0.22916660319952709,
+      "leader_msg_norm": 2.4500318348407744,
+      "fall_rate": 0.0
+    }
+  ],
+  "elapsed_sec": 468.7338023120001
+}
